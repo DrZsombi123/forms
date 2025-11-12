@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div id="urlap">
+        <form method="get">
+            <fieldset>
+                <label for="vname">Vezetéknév:</label>
+                <input type="text" id="vname" name="vname" max="20" placeholder="Családi neve">
+                <label for="kname">Keresztnév:</label>
+                <input type="text" id="kname" name="kname" placeholder="Keresztneve"><br>
+                <label>Neme:</label>
+                <input type="radio" name="sex" id="férfi">
+                <label for="sex">Férfi</label>
+                <input type="radio" name="sex" id="nő">
+                <label for="sex">Nő</label><br>
+                <label for="nap">Érkezés dátuma:</label>
+                <input type="date" id="nap" name="nap">
+                <br><label for="ejsz">Éjszakák száma:</label>
+                <input type="range" min="1" max="7" id="ejsz" name="ejsz" value="5">
+                <br><label for="kaja">Étkezés:</label>
+                <select name="kaja" id="kaja">
+                    <option value="nincs">Nincs</option>
+                    <option value="reggeli" selected>Reggeli</option>
+                    <option value="felpanzio">Félpanzió</option>
+                    <option value="teljes etkezes">Teljes étkezés</option>
+                </select>
+                <br><label>Szolgáltatások:</label>
+                <input type="checkbox" name="transzfer">
+                <label for="transzfer">transzfer</label>
+                <input type="checkbox" name="keso">
+                <label for="keso">kései érkezes</label>
+                <input type="checkbox" name="kora">
+                <label for="kora">korai távozás</label>
+                <br><input type="submit" value="Elküld">
+            </fieldset>
+        </form>
+    </div>
+
+    <div id="cim">
+        <div class="container">
+            <h1>Hooking</h1>
+            <h2>#1 place to hook up</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+                fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
+                deserunt mollit anim id est laborum</p>
+        </div>
+    </div>
+</body>
+
+</html>

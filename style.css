@@ -1,0 +1,32 @@
+
+
+body{
+    background-image: url(santa-cruz-2287588.jpg);
+    
+}
+fieldset{
+    background-color: rgba(255, 255, 255, 0.3);
+    width: 300px;
+    border-radius: 25px;
+    padding: 20px;
+    margin: 10px;
+}
+div {
+    width: 49%;
+    
+    display: inline-block;
+}
+#cim{
+    
+    align-items: center;
+    
+    color:  white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+p{
+    color: lightgray;
+}
